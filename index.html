@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="AI MOVIE LAB（AI映像研究会） — 生成AIで公益性の高いショート動画を生み出す研究拠点。Google AIと各種生成AIツールを駆使し、最短ルートのノウハウを体系化するクリエイターコミュニティ。" />
+<meta property="og:title" content="AI MOVIE LAB — AI映像研究会" />
+<meta property="og:description" content="生成AIで、公益性の高い映像を。研究で繋がる、クリエイターのスタジオ。" />
+<meta property="og:image" content="./assets/hero-symbol.png" />
+<meta property="og:type" content="website" />
+<meta name="theme-color" content="#000000" />
+<title>AI MOVIE LAB — AI映像研究会</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+
+<!-- LOADER -->
+<div class="loader" id="loader">
+  <div class="loader-grid"></div>
+  <div class="loader-content">
+    <div class="loader-ascii" id="loaderAscii"></div>
+    <div class="loader-progress" id="loaderProgress">//. /0/. /00</div>
+  </div>
+</div>
+
+<!-- CURSOR DOT -->
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- TOP NAV -->
+<header class="topnav" id="topnav">
+  <div class="topnav-left">
+    <span class="brand-mark">AI MOVIE LAB</span>
+    <span class="brand-sub">/ AI 映像研究会</span>
+  </div>
+  <nav class="topnav-pill">
+    <a href="#work" class="pill-link">WORK</a>
+    <span class="pill-divider">—</span>
+    <a href="#join" class="pill-link">CONTACT</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="hero-bg">
+    <img src="./assets/hero-symbol.png" alt="AI MOVIE LAB Symbol" class="hero-img" id="heroImg" />
+    <div class="hero-vignette"></div>
+    <div class="hero-scanlines"></div>
+  </div>
+  <div class="hero-overlay">
+    <div class="hero-meta hero-meta-tl">
+      <span class="meta-dot"></span>
+      <span class="meta-label">LAB / 001</span>
+    </div>
+    <div class="hero-meta hero-meta-tr">
+      <span class="meta-label">EST. 2026 — TOKYO</span>
+    </div>
+    <div class="hero-center">
+      <p class="hero-eyebrow">SHORT VIDEO RESEARCH COLLECTIVE</p>
+      <h1 class="hero-title">A I &nbsp; M O V I E &nbsp; L A B</h1>
+      <p class="hero-sub">生成AIで、公益性の高い映像を。<br />研究で繋がる、8人のクリエイターのスタジオ。</p>
+    </div>
+    <div class="hero-bottom">
+      <div class="scroll-indicator">
+        <span class="scroll-text">SCROLL</span>
+        <span class="scroll-line"></span>
+      </div>
+      <div class="hero-meta-br">
+        <span class="meta-label">//. ENTER / LAB</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MANIFESTO -->
+<section class="manifesto" id="manifesto">
+  <div class="section-num">/ 01 — MANIFESTO</div>
+  <div class="manifesto-inner">
+    <p class="manifesto-quote-mark">「</p>
+    <h2 class="manifesto-text">
+      <span class="word">Google&nbsp;AI</span> <span class="word">と</span> <span class="word">各種生成AIツール</span> <span class="word">を駆使した</span><br />
+      <span class="word strong">公益性の高い</span> <span class="word strong">ショート動画</span> <span class="word">の制作と、</span><br />
+      その <span class="word strong">最短ルート（ノウハウ）</span> を<br />
+      <span class="word">自分たちで体系化する。</span>
+    </h2>
+    <p class="manifesto-quote-mark right">」</p>
+    <p class="manifesto-credit">— 活動理念 / FOUNDING PRINCIPLE</p>
+  </div>
+</section>
+
+<!-- 4 PILLARS -->
+<section class="pillars" id="pillars">
+  <div class="section-num">/ 02 — FOUR PILLARS</div>
+  <h2 class="section-title">深掘りする <em>4つの軸</em></h2>
+  <p class="section-lede">単に動画を作るだけでなく、その仕組みを研究します。<br />毎週、4本の柱でメンバーが手を動かし、検証し、共有する。</p>
+
+  <div class="pillar-grid">
+    <article class="pillar-card" data-pillar="01">
+      <div class="pillar-num">01</div>
+      <div class="pillar-icon">🛠</div>
+      <h3 class="pillar-title">TOOLS<span class="pillar-jp">ツールの比較</span></h3>
+      <p class="pillar-desc">最新のAIツールを実際に触り、それぞれの強みや特性を検証します。Veo / Runway / Pika / Sora / Kling…全部当てる。</p>
+      <div class="pillar-tags">
+        <span>Veo3</span><span>Runway</span><span>Pika</span><span>Sora</span><span>Kling</span>
+      </div>
+    </article>
+
+    <article class="pillar-card" data-pillar="02">
+      <div class="pillar-num">02</div>
+      <div class="pillar-icon">✍</div>
+      <h3 class="pillar-title">PROMPT<span class="pillar-jp">プロンプト技術の構築</span></h3>
+      <p class="pillar-desc">理想のアウトプットを出すための「言葉の設計図」を磨き上げます。テンプレを共有し、毎日叩いて改良する。</p>
+      <div class="pillar-tags">
+        <span>Template</span><span>Camera</span><span>Lighting</span><span>Motion</span>
+      </div>
+    </article>
+
+    <article class="pillar-card" data-pillar="03">
+      <div class="pillar-num">03</div>
+      <div class="pillar-icon">🎬</div>
+      <h3 class="pillar-title">CONTENT<span class="pillar-jp">コンテンツの探求</span></h3>
+      <p class="pillar-desc">視聴者の心に刺さり、かつ公益性のあるテーマを模索します。「ただバズる」ではなく「届く」ものを。</p>
+      <div class="pillar-tags">
+        <span>Public&nbsp;Interest</span><span>Storytelling</span><span>Theme</span>
+      </div>
+    </article>
+
+    <article class="pillar-card" data-pillar="04">
+      <div class="pillar-num">04</div>
+      <div class="pillar-icon">📊</div>
+      <h3 class="pillar-title">PERFORMANCE<span class="pillar-jp">分析と改善</span></h3>
+      <p class="pillar-desc">投稿結果をデータで捉え、次の一手をロジカルに導き出します。日次レポートで全員の伸びを共有。</p>
+      <div class="pillar-tags">
+        <span>YouTube</span><span>Instagram</span><span>TikTok</span><span>X</span>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- INSIDE THE LAB -->
+<section class="inside" id="work">
+  <div class="section-num">/ 03 — INSIDE THE LAB</div>
+  <h2 class="section-title">研究室の <em>解剖図</em></h2>
+  <p class="section-lede">Discord上に構築された、6カテゴリ・20以上のチャンネル。<br />議論・実験・成果・SNS連携が縦割りでつながる。</p>
+
+  <div class="channel-board">
+    <div class="channel-col">
+      <div class="channel-cat">📌 HOME</div>
+      <ul class="channel-list">
+        <li><span class="hash">#</span>活動指針・ルール</li>
+        <li><span class="hash">#</span>運営</li>
+        <li><span class="hash">#</span>discord改善案</li>
+        <li><span class="hash">#</span>サーバーの設定</li>
+      </ul>
+    </div>
+    <div class="channel-col">
+      <div class="channel-cat">👥 COMMUNITY</div>
+      <ul class="channel-list">
+        <li><span class="hash">#</span>雑談</li>
+        <li><span class="hash">#</span>話したいこと</li>
+        <li><span class="hash">#</span>ちょっと教えて</li>
+        <li><span class="hash">#</span>委員会sns</li>
+        <li><span class="hash">#</span>筋肉トーク</li>
+        <li><span class="hash">#</span>ねこチャンネル</li>
+      </ul>
+    </div>
+    <div class="channel-col highlight">
+      <div class="channel-cat">📋 OUTPUT</div>
+      <ul class="channel-list">
+        <li><span class="hash">#</span>【日次】個人レポ <span class="badge">LIVE</span></li>
+        <li><span class="hash">#</span>今日の成果物</li>
+        <li><span class="hash">#</span>週次まとめ</li>
+      </ul>
+      <div class="channel-pulse"></div>
+    </div>
+    <div class="channel-col">
+      <div class="channel-cat">🍎 LEARNING</div>
+      <ul class="channel-list">
+        <li><span class="hash">#</span>プロンプト集</li>
+        <li><span class="hash">#</span>アイディア</li>
+        <li><span class="hash">#</span>学び・お役立ち</li>
+      </ul>
+    </div>
+    <div class="channel-col">
+      <div class="channel-cat">📺 SNS FEEDS</div>
+      <ul class="channel-list">
+        <li><span class="hash">#</span>youtube</li>
+        <li><span class="hash">#</span>instagram</li>
+        <li><span class="hash">#</span>tiktok</li>
+        <li><span class="hash">#</span>x</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- DAILY PULSE -->
+<section class="pulse" id="pulse">
+  <div class="section-num">/ 04 — DAILY PULSE</div>
+  <h2 class="section-title">毎日が、<em>研究日誌</em>。</h2>
+  <p class="section-lede">メンバーは日次で個人レポを投稿。<br />「右肩上がり」を全員で観測する。それが、AI映像研究会のリズム。</p>
+
+  <div class="pulse-grid" id="pulseGrid"></div>
+
+  <div class="pulse-stats">
+    <div class="stat">
+      <div class="stat-num" data-count="365">000</div>
+      <div class="stat-label">DAYS&nbsp;OF&nbsp;LAB</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num" data-count="8">0</div>
+      <div class="stat-label">MEMBERS</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num" data-count="20">0</div>
+      <div class="stat-label">CHANNELS</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num" data-count="4">0</div>
+      <div class="stat-label">PILLARS</div>
+    </div>
+  </div>
+</section>
+
+<!-- WHO WE ARE -->
+<section class="who" id="who">
+  <div class="section-num">/ 05 — WHO WE ARE</div>
+  <div class="who-inner">
+    <h2 class="who-quote">
+      <span>“ ここには、</span>
+      <span class="emph">多才でユニーク</span>
+      <span>なメンバーが</span>
+      <span class="emph">集まっています。</span>
+      <span>周りに合わせる必要はない。</span>
+      <span class="emph">自分らしさ</span>
+      <span>を全開にして、</span>
+      <span class="emph">やりたい事</span>
+      <span>に全力で取り組んでください。 ”</span>
+    </h2>
+    <p class="who-credit">— Welcome message / from the leader</p>
+
+    <div class="who-roster">
+      <div class="roster-row">
+        <span class="roster-num">01</span>
+        <span class="roster-name">そういちろう</span>
+        <span class="roster-role">FOUNDER / DIRECTOR</span>
+      </div>
+      <div class="roster-row">
+        <span class="roster-num">02</span>
+        <span class="roster-name">Rin</span>
+        <span class="roster-role">DATA / GROWTH</span>
+      </div>
+      <div class="roster-row">
+        <span class="roster-num">03</span>
+        <span class="roster-name">noa</span>
+        <span class="roster-role">CONTENT</span>
+      </div>
+      <div class="roster-row">
+        <span class="roster-num">04</span>
+        <span class="roster-name">うの</span>
+        <span class="roster-role">CREATIVE</span>
+      </div>
+      <div class="roster-row">
+        <span class="roster-num">05</span>
+        <span class="roster-name">こうき</span>
+        <span class="roster-role">DESIGN / 藝大</span>
+      </div>
+      <div class="roster-row">
+        <span class="roster-num">06</span>
+        <span class="roster-name">+ more</span>
+        <span class="roster-role">研究員募集中</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- JOIN -->
+<section class="join" id="join">
+  <div class="section-num">/ 06 — JOIN THE LAB</div>
+  <div class="join-inner">
+    <div class="join-spark"></div>
+    <h2 class="join-headline">
+      <span>あなたの</span>
+      <em>「やりたい事」</em>
+      <span>を、</span><br />
+      研究材料に。
+    </h2>
+    <p class="join-sub">
+      未経験OK・学生歓迎・全国どこからでも。<br />
+      Discordに入って、まずは自己紹介から。
+    </p>
+    <a href="https://discord.com/" class="join-cta" id="joinCta">
+      <span class="cta-icon">▶</span>
+      <span class="cta-text">DISCORDで参加する</span>
+      <span class="cta-arrow">→</span>
+    </a>
+    <p class="join-meta">※ 招待リンクはリーダーから配布されます</p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-col">
+      <div class="footer-brand">AI MOVIE LAB</div>
+      <p class="footer-tag">/ AI 映像研究会 — Tokyo / 2026</p>
+    </div>
+    <div class="footer-col">
+      <div class="footer-label">EXPLORE</div>
+      <a href="#manifesto">Manifesto</a>
+      <a href="#pillars">4 Pillars</a>
+      <a href="#work">Inside the Lab</a>
+      <a href="#pulse">Daily Pulse</a>
+    </div>
+    <div class="footer-col">
+      <div class="footer-label">CONTACT</div>
+      <a href="#join">Discord</a>
+      <a href="mailto:">Email</a>
+    </div>
+    <div class="footer-col">
+      <div class="footer-label">STATUS</div>
+      <p class="status-line"><span class="status-dot"></span>LIVE / 8 members online</p>
+      <p class="status-line muted">//. /3/. /75 SYSTEM OK</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 AI MOVIE LAB</span>
+    <span class="muted">DESIGNED BY / こうき @ 東京藝大デザイン</span>
+  </div>
+</footer>
+
+<script src="./main.js"></script>
+</body>
+</html>
